@@ -1,0 +1,39 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #F5F0E8;
+  --bg-card: #FFFFFF;
+  --text-primary: #2C2C2A;
+  --text-muted: #888780;
+  --text-hint: #B4B2A9;
+  --border: #D3CFC4;
+  --toggle-bg: #EAE5D8;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Jost', system-ui, sans-serif;
+}
+
+[data-theme="dark"] {
+  --bg: #1C1A17;
+  --bg-card: #2C2A26;
+  --text-primary: #F5F0E8;
+  --text-muted: #888780;
+  --text-hint: #5F5E5A;
+  --border: #3C3A35;
+  --toggle-bg: #2C2A26;
+}
+
+body {
+  font-family: var(--sans);
+  background: var(--bg);
+  color: var(--text-primary);
+  min-height: 100vh;
+  transition: background 0.3s, color 0.3s;
+}
+
+#root {
+  max-width: 430px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
